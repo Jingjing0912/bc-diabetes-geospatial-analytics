@@ -1,0 +1,171 @@
+Health Authority,Fiscal Year,Health Region,Region Description / HSDA,Urban/Rural,Count,Population,Rate
+BC,2015/16,All BC,,,"426,363","4,651,465",9.1
+BC,2016/17,All BC,,,"440,183","4,729,629",9.2
+BC,2017/18,All BC,,,"454,598","4,814,090",9.2
+BC,2018/19,All BC,,,"471,122","4,910,458",9.3
+BC,2019/20,All BC,,,"487,805","5,017,319",9.4
+BC,2020/21,All BC,,,"503,219","5,114,304",9.4
+BC,2021/22,All BC,,,"524,591","5,234,246",9.5
+BC,2022/23,All BC,,,"548,915","5,401,043",9.7
+BC,2023/24,All BC,,,"571,363","5,584,680",9.8
+BC,2024/25,All BC,,,"594,231","5,743,557",9.9
+Fraser Health,2015/16,--Fraser East,Fraser East,,"31,496","292,160",11.2
+Fraser Health,2016/17,--Fraser East,Fraser East,,"32,975","301,540",11.3
+Fraser Health,2017/18,--Fraser East,Fraser East,,"34,153","308,986",11.3
+Fraser Health,2018/19,--Fraser East,Fraser East,,"35,460","315,629",11.4
+Fraser Health,2019/20,--Fraser East,Fraser East,,"36,652","323,134",11.5
+Fraser Health,2020/21,--Fraser East,Fraser East,,"37,937","330,502",11.6
+Fraser Health,2021/22,--Fraser East,Fraser East,,"39,494","338,119",11.8
+Fraser Health,2022/23,--Fraser East,Fraser East,,"41,164","347,773",12.0
+Fraser Health,2023/24,--Fraser East,Fraser East,,"43,149","362,065",12.1
+Fraser Health,2024/25,--Fraser East,Fraser East,,"44,943","375,764",12.2
+Fraser Health,2015/16,--Fraser North,Fraser North,,"57,628","625,325",10.2
+Fraser Health,2016/17,--Fraser North,Fraser North,,"59,425","634,763",10.2
+Fraser Health,2017/18,--Fraser North,Fraser North,,"61,274","645,597",10.2
+Fraser Health,2018/19,--Fraser North,Fraser North,,"63,692","657,270",10.3
+Fraser Health,2019/20,--Fraser North,Fraser North,,"66,299","673,017",10.4
+Fraser Health,2020/21,--Fraser North,Fraser North,,"68,593","687,355",10.5
+Fraser Health,2021/22,--Fraser North,Fraser North,,"71,569","701,100",10.6
+Fraser Health,2022/23,--Fraser North,Fraser North,,"75,097","727,017",10.7
+Fraser Health,2023/24,--Fraser North,Fraser North,,"78,835","755,008",10.8
+Fraser Health,2024/25,--Fraser North,Fraser North,,"82,544","783,920",10.9
+Fraser Health,2015/16,--Fraser South,Fraser South,,"81,054","769,244",11.5
+Fraser Health,2016/17,--Fraser South,Fraser South,,"84,560","787,457",11.6
+Fraser Health,2017/18,--Fraser South,Fraser South,,"87,913","806,526",11.7
+Fraser Health,2018/19,--Fraser South,Fraser South,,"91,761","831,396",11.9
+Fraser Health,2019/20,--Fraser South,Fraser South,,"95,701","856,570",12.1
+Fraser Health,2020/21,--Fraser South,Fraser South,,"99,612","878,718",12.2
+Fraser Health,2021/22,--Fraser South,Fraser South,,"104,733","900,121",12.5
+Fraser Health,2022/23,--Fraser South,Fraser South,,"110,995","938,132",12.8
+Fraser Health,2023/24,--Fraser South,Fraser South,,"116,457","989,851",13.0
+Fraser Health,2024/25,--Fraser South,Fraser South,,"122,108","1,030,512",13.2
+Interior Health,2015/16,--East Kootenay,East Kootenay,,"6,526","79,083",7.7
+Interior Health,2016/17,--East Kootenay,East Kootenay,,"6,733","80,120",7.7
+Interior Health,2017/18,--East Kootenay,East Kootenay,,"6,947","81,403",7.7
+Interior Health,2018/19,--East Kootenay,East Kootenay,,"7,120","83,164",7.7
+Interior Health,2019/20,--East Kootenay,East Kootenay,,"7,264","84,860",7.7
+Interior Health,2020/21,--East Kootenay,East Kootenay,,"7,370","87,098",7.5
+Interior Health,2021/22,--East Kootenay,East Kootenay,,"7,633","90,552",7.5
+Interior Health,2022/23,--East Kootenay,East Kootenay,,"7,860","93,621",7.5
+Interior Health,2023/24,--East Kootenay,East Kootenay,,"7,985","96,337",7.4
+Interior Health,2024/25,--East Kootenay,East Kootenay,,"8,114","98,532",7.3
+Interior Health,2015/16,--Kootenay Boundary,Kootenay Boundary,,"6,132","78,338",6.7
+Interior Health,2016/17,--Kootenay Boundary,Kootenay Boundary,,"6,327","79,465",6.7
+Interior Health,2017/18,--Kootenay Boundary,Kootenay Boundary,,"6,485","81,031",6.7
+Interior Health,2018/19,--Kootenay Boundary,Kootenay Boundary,,"6,638","82,238",6.8
+Interior Health,2019/20,--Kootenay Boundary,Kootenay Boundary,,"6,669","83,348",6.7
+Interior Health,2020/21,--Kootenay Boundary,Kootenay Boundary,,"6,705","84,919",6.5
+Interior Health,2021/22,--Kootenay Boundary,Kootenay Boundary,,"6,939","87,339",6.5
+Interior Health,2022/23,--Kootenay Boundary,Kootenay Boundary,,"7,106","89,568",6.5
+Interior Health,2023/24,--Kootenay Boundary,Kootenay Boundary,,"7,288","91,247",6.5
+Interior Health,2024/25,--Kootenay Boundary,Kootenay Boundary,,"7,454","92,968",6.5
+Interior Health,2015/16,--Okanagan,Okanagan,,"31,162","360,983",7.2
+Interior Health,2016/17,--Okanagan,Okanagan,,"32,140","371,556",7.2
+Interior Health,2017/18,--Okanagan,Okanagan,,"33,096","380,576",7.2
+Interior Health,2018/19,--Okanagan,Okanagan,,"34,138","389,341",7.2
+Interior Health,2019/20,--Okanagan,Okanagan,,"35,104","397,849",7.2
+Interior Health,2020/21,--Okanagan,Okanagan,,"36,151","409,193",7.2
+Interior Health,2021/22,--Okanagan,Okanagan,,"37,705","424,294",7.3
+Interior Health,2022/23,--Okanagan,Okanagan,,"38,828","436,488",7.3
+Interior Health,2023/24,--Okanagan,Okanagan,,"40,090","448,246",7.4
+Interior Health,2024/25,--Okanagan,Okanagan,,"41,986","458,475",7.5
+Interior Health,2015/16,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"20,691","221,964",8.5
+Interior Health,2016/17,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"21,275","226,233",8.5
+Interior Health,2017/18,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"22,157","230,564",8.6
+Interior Health,2018/19,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"23,027","235,829",8.7
+Interior Health,2019/20,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"23,736","239,031",8.8
+Interior Health,2020/21,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"24,403","243,130",8.8
+Interior Health,2021/22,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"25,288","249,865",8.8
+Interior Health,2022/23,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"26,262","255,695",8.9
+Interior Health,2023/24,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"26,959","261,312",9.0
+Interior Health,2024/25,--Thompson Cariboo Shuswap,Thompson Cariboo Shuswap,,"27,701","265,912",9.0
+Island Health,2015/16,--Central Vancouver Island,Central Vancouver Island,,"27,512","270,230",8.3
+Island Health,2016/17,--Central Vancouver Island,Central Vancouver Island,,"28,565","279,078",8.3
+Island Health,2017/18,--Central Vancouver Island,Central Vancouver Island,,"29,369","286,029",8.2
+Island Health,2018/19,--Central Vancouver Island,Central Vancouver Island,,"30,409","292,074",8.3
+Island Health,2019/20,--Central Vancouver Island,Central Vancouver Island,,"31,396","297,138",8.3
+Island Health,2020/21,--Central Vancouver Island,Central Vancouver Island,,"32,265","303,948",8.3
+Island Health,2021/22,--Central Vancouver Island,Central Vancouver Island,,"33,348","311,611",8.3
+Island Health,2022/23,--Central Vancouver Island,Central Vancouver Island,,"34,463","318,015",8.4
+Island Health,2023/24,--Central Vancouver Island,Central Vancouver Island,,"35,417","324,307",8.5
+Island Health,2024/25,--Central Vancouver Island,Central Vancouver Island,,"36,533","330,444",8.6
+Island Health,2015/16,--North Vancouver Island,North Vancouver Island,,"11,350","120,897",8.0
+Island Health,2016/17,--North Vancouver Island,North Vancouver Island,,"11,972","124,467",8.1
+Island Health,2017/18,--North Vancouver Island,North Vancouver Island,,"12,584","127,670",8.2
+Island Health,2018/19,--North Vancouver Island,North Vancouver Island,,"13,076","130,455",8.2
+Island Health,2019/20,--North Vancouver Island,North Vancouver Island,,"13,497","132,617",8.2
+Island Health,2020/21,--North Vancouver Island,North Vancouver Island,,"13,838","135,633",8.2
+Island Health,2021/22,--North Vancouver Island,North Vancouver Island,,"14,304","139,379",8.2
+Island Health,2022/23,--North Vancouver Island,North Vancouver Island,,"14,728","142,386",8.2
+Island Health,2023/24,--North Vancouver Island,North Vancouver Island,,"15,105","145,294",8.2
+Island Health,2024/25,--North Vancouver Island,North Vancouver Island,,"15,420","147,977",8.2
+Island Health,2015/16,--South Vancouver Island,South Vancouver Island,,"31,359","367,120",7.6
+Island Health,2016/17,--South Vancouver Island,South Vancouver Island,,"32,341","377,850",7.6
+Island Health,2017/18,--South Vancouver Island,South Vancouver Island,,"33,406","385,528",7.6
+Island Health,2018/19,--South Vancouver Island,South Vancouver Island,,"34,649","394,513",7.7
+Island Health,2019/20,--South Vancouver Island,South Vancouver Island,,"36,221","405,352",7.8
+Island Health,2020/21,--South Vancouver Island,South Vancouver Island,,"37,150","414,074",7.7
+Island Health,2021/22,--South Vancouver Island,South Vancouver Island,,"38,371","425,185",7.8
+Island Health,2022/23,--South Vancouver Island,South Vancouver Island,,"39,988","435,903",7.9
+Island Health,2023/24,--South Vancouver Island,South Vancouver Island,,"41,268","446,091",8.0
+Island Health,2024/25,--South Vancouver Island,South Vancouver Island,,"42,735","457,006",8.1
+Northern Health,2015/16,--Northeast,Northeast,,"4,568","69,490",9.3
+Northern Health,2016/17,--Northeast,Northeast,,"4,621","68,157",9.4
+Northern Health,2017/18,--Northeast,Northeast,,"4,815","68,230",9.6
+Northern Health,2018/19,--Northeast,Northeast,,"4,935","68,630",9.6
+Northern Health,2019/20,--Northeast,Northeast,,"5,111","69,422",9.7
+Northern Health,2020/21,--Northeast,Northeast,,"5,330","69,925",9.8
+Northern Health,2021/22,--Northeast,Northeast,,"5,666","70,974",10.1
+Northern Health,2022/23,--Northeast,Northeast,,"5,953","72,804",10.3
+Northern Health,2023/24,--Northeast,Northeast,,"6,300","74,565",10.5
+Northern Health,2024/25,--Northeast,Northeast,,"6,533","76,727",10.5
+Northern Health,2015/16,--Northern Interior,Northern Interior,,"12,383","142,910",9.6
+Northern Health,2016/17,--Northern Interior,Northern Interior,,"12,724","143,308",9.7
+Northern Health,2017/18,--Northern Interior,Northern Interior,,"13,100","145,081",9.7
+Northern Health,2018/19,--Northern Interior,Northern Interior,,"13,531","146,902",9.8
+Northern Health,2019/20,--Northern Interior,Northern Interior,,"14,019","148,288",9.9
+Northern Health,2020/21,--Northern Interior,Northern Interior,,"14,444","149,161",10.0
+Northern Health,2021/22,--Northern Interior,Northern Interior,,"14,979","150,375",10.2
+Northern Health,2022/23,--Northern Interior,Northern Interior,,"15,568","152,753",10.3
+Northern Health,2023/24,--Northern Interior,Northern Interior,,"16,193","155,258",10.5
+Northern Health,2024/25,--Northern Interior,Northern Interior,,"16,745","157,628",10.6
+Northern Health,2015/16,--Northwest,Northwest,,"6,144","74,658",9.3
+Northern Health,2016/17,--Northwest,Northwest,,"6,287","74,183",9.4
+Northern Health,2017/18,--Northwest,Northwest,,"6,446","74,123",9.5
+Northern Health,2018/19,--Northwest,Northwest,,"6,574","74,658",9.5
+Northern Health,2019/20,--Northwest,Northwest,,"6,730","75,630",9.5
+Northern Health,2020/21,--Northwest,Northwest,,"6,936","76,505",9.6
+Northern Health,2021/22,--Northwest,Northwest,,"7,088","77,339",9.6
+Northern Health,2022/23,--Northwest,Northwest,,"7,334","78,290",9.8
+Northern Health,2023/24,--Northwest,Northwest,,"7,533","79,677",9.8
+Northern Health,2024/25,--Northwest,Northwest,,"7,684","81,311",9.8
+Vancouver Coastal Health,2015/16,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"21,543","290,407",7.1
+Vancouver Coastal Health,2016/17,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"22,037","291,726",7.1
+Vancouver Coastal Health,2017/18,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"22,712","294,898",7.2
+Vancouver Coastal Health,2018/19,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"23,332","298,863",7.2
+Vancouver Coastal Health,2019/20,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"24,059","304,371",7.2
+Vancouver Coastal Health,2020/21,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"24,872","311,099",7.3
+Vancouver Coastal Health,2021/22,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"25,797","316,994",7.4
+Vancouver Coastal Health,2022/23,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"27,045","324,957",7.5
+Vancouver Coastal Health,2023/24,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"28,112","334,223",7.6
+Vancouver Coastal Health,2024/25,--North Shore/Coast Garibaldi,North Shore/Coast Garibaldi,,"29,135","343,592",7.7
+Vancouver Coastal Health,2015/16,--Richmond,Richmond,,"20,711","202,284",10.2
+Vancouver Coastal Health,2016/17,--Richmond,Richmond,,"21,321","202,332",10.3
+Vancouver Coastal Health,2017/18,--Richmond,Richmond,,"22,095","204,546",10.4
+Vancouver Coastal Health,2018/19,--Richmond,Richmond,,"23,205","208,353",10.6
+Vancouver Coastal Health,2019/20,--Richmond,Richmond,,"24,209","212,972",10.7
+Vancouver Coastal Health,2020/21,--Richmond,Richmond,,"25,213","216,433",10.9
+Vancouver Coastal Health,2021/22,--Richmond,Richmond,,"26,646","221,275",11.1
+Vancouver Coastal Health,2022/23,--Richmond,Richmond,,"28,228","229,329",11.3
+Vancouver Coastal Health,2023/24,--Richmond,Richmond,,"29,537","237,316",11.4
+Vancouver Coastal Health,2024/25,--Richmond,Richmond,,"30,974","243,458",11.5
+Vancouver Coastal Health,2015/16,--Vancouver,Vancouver,,"54,633","648,578",9.2
+Vancouver Coastal Health,2016/17,--Vancouver,Vancouver,,"55,395","650,687",9.2
+Vancouver Coastal Health,2017/18,--Vancouver,Vancouver,,"56,533","657,449",9.2
+Vancouver Coastal Health,2018/19,--Vancouver,Vancouver,,"58,432","671,096",9.3
+Vancouver Coastal Health,2019/20,--Vancouver,Vancouver,,"60,384","686,403",9.4
+Vancouver Coastal Health,2020/21,--Vancouver,Vancouver,,"61,671","689,193",9.4
+Vancouver Coastal Health,2021/22,--Vancouver,Vancouver,,"63,914","699,794",9.5
+Vancouver Coastal Health,2022/23,--Vancouver,Vancouver,,"66,851","724,759",9.7
+Vancouver Coastal Health,2023/24,--Vancouver,Vancouver,,"69,386","746,401",9.8
+Vancouver Coastal Health,2024/25,--Vancouver,Vancouver,,"71,959","761,783",9.8

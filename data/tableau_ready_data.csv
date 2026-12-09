@@ -1,0 +1,171 @@
+Health_Authority,Region,Fiscal_Year,Count,Population,Rate
+BC,All,2015/16,426363,4651465,9.1
+BC,All,2016/17,440183,4729629,9.2
+BC,All,2017/18,454598,4814090,9.2
+BC,All,2018/19,471122,4910458,9.3
+BC,All,2019/20,487805,5017319,9.4
+BC,All,2020/21,503219,5114304,9.4
+BC,All,2021/22,524591,5234246,9.5
+BC,All,2022/23,548915,5401043,9.7
+BC,All,2023/24,571363,5584680,9.8
+BC,All,2024/25,594231,5743557,9.9
+Fraser Health,Fraser East,2015/16,31496,292160,11.2
+Fraser Health,Fraser East,2016/17,32975,301540,11.3
+Fraser Health,Fraser East,2017/18,34153,308986,11.3
+Fraser Health,Fraser East,2018/19,35460,315629,11.4
+Fraser Health,Fraser East,2019/20,36652,323134,11.5
+Fraser Health,Fraser East,2020/21,37937,330502,11.6
+Fraser Health,Fraser East,2021/22,39494,338119,11.8
+Fraser Health,Fraser East,2022/23,41164,347773,12.0
+Fraser Health,Fraser East,2023/24,43149,362065,12.1
+Fraser Health,Fraser East,2024/25,44943,375764,12.2
+Fraser Health,Fraser North,2015/16,57628,625325,10.2
+Fraser Health,Fraser North,2016/17,59425,634763,10.2
+Fraser Health,Fraser North,2017/18,61274,645597,10.2
+Fraser Health,Fraser North,2018/19,63692,657270,10.3
+Fraser Health,Fraser North,2019/20,66299,673017,10.4
+Fraser Health,Fraser North,2020/21,68593,687355,10.5
+Fraser Health,Fraser North,2021/22,71569,701100,10.6
+Fraser Health,Fraser North,2022/23,75097,727017,10.7
+Fraser Health,Fraser North,2023/24,78835,755008,10.8
+Fraser Health,Fraser North,2024/25,82544,783920,10.9
+Fraser Health,Fraser South,2015/16,81054,769244,11.5
+Fraser Health,Fraser South,2016/17,84560,787457,11.6
+Fraser Health,Fraser South,2017/18,87913,806526,11.7
+Fraser Health,Fraser South,2018/19,91761,831396,11.9
+Fraser Health,Fraser South,2019/20,95701,856570,12.1
+Fraser Health,Fraser South,2020/21,99612,878718,12.2
+Fraser Health,Fraser South,2021/22,104733,900121,12.5
+Fraser Health,Fraser South,2022/23,110995,938132,12.8
+Fraser Health,Fraser South,2023/24,116457,989851,13.0
+Fraser Health,Fraser South,2024/25,122108,1030512,13.2
+Interior Health,East Kootenay,2015/16,6526,79083,7.7
+Interior Health,East Kootenay,2016/17,6733,80120,7.7
+Interior Health,East Kootenay,2017/18,6947,81403,7.7
+Interior Health,East Kootenay,2018/19,7120,83164,7.7
+Interior Health,East Kootenay,2019/20,7264,84860,7.7
+Interior Health,East Kootenay,2020/21,7370,87098,7.5
+Interior Health,East Kootenay,2021/22,7633,90552,7.5
+Interior Health,East Kootenay,2022/23,7860,93621,7.5
+Interior Health,East Kootenay,2023/24,7985,96337,7.4
+Interior Health,East Kootenay,2024/25,8114,98532,7.3
+Interior Health,Kootenay Boundary,2015/16,6132,78338,6.7
+Interior Health,Kootenay Boundary,2016/17,6327,79465,6.7
+Interior Health,Kootenay Boundary,2017/18,6485,81031,6.7
+Interior Health,Kootenay Boundary,2018/19,6638,82238,6.8
+Interior Health,Kootenay Boundary,2019/20,6669,83348,6.7
+Interior Health,Kootenay Boundary,2020/21,6705,84919,6.5
+Interior Health,Kootenay Boundary,2021/22,6939,87339,6.5
+Interior Health,Kootenay Boundary,2022/23,7106,89568,6.5
+Interior Health,Kootenay Boundary,2023/24,7288,91247,6.5
+Interior Health,Kootenay Boundary,2024/25,7454,92968,6.5
+Interior Health,Okanagan,2015/16,31162,360983,7.2
+Interior Health,Okanagan,2016/17,32140,371556,7.2
+Interior Health,Okanagan,2017/18,33096,380576,7.2
+Interior Health,Okanagan,2018/19,34138,389341,7.2
+Interior Health,Okanagan,2019/20,35104,397849,7.2
+Interior Health,Okanagan,2020/21,36151,409193,7.2
+Interior Health,Okanagan,2021/22,37705,424294,7.3
+Interior Health,Okanagan,2022/23,38828,436488,7.3
+Interior Health,Okanagan,2023/24,40090,448246,7.4
+Interior Health,Okanagan,2024/25,41986,458475,7.5
+Interior Health,Thompson Cariboo Shuswap,2015/16,20691,221964,8.5
+Interior Health,Thompson Cariboo Shuswap,2016/17,21275,226233,8.5
+Interior Health,Thompson Cariboo Shuswap,2017/18,22157,230564,8.6
+Interior Health,Thompson Cariboo Shuswap,2018/19,23027,235829,8.7
+Interior Health,Thompson Cariboo Shuswap,2019/20,23736,239031,8.8
+Interior Health,Thompson Cariboo Shuswap,2020/21,24403,243130,8.8
+Interior Health,Thompson Cariboo Shuswap,2021/22,25288,249865,8.8
+Interior Health,Thompson Cariboo Shuswap,2022/23,26262,255695,8.9
+Interior Health,Thompson Cariboo Shuswap,2023/24,26959,261312,9.0
+Interior Health,Thompson Cariboo Shuswap,2024/25,27701,265912,9.0
+Island Health,Central Vancouver Island,2015/16,27512,270230,8.3
+Island Health,Central Vancouver Island,2016/17,28565,279078,8.3
+Island Health,Central Vancouver Island,2017/18,29369,286029,8.2
+Island Health,Central Vancouver Island,2018/19,30409,292074,8.3
+Island Health,Central Vancouver Island,2019/20,31396,297138,8.3
+Island Health,Central Vancouver Island,2020/21,32265,303948,8.3
+Island Health,Central Vancouver Island,2021/22,33348,311611,8.3
+Island Health,Central Vancouver Island,2022/23,34463,318015,8.4
+Island Health,Central Vancouver Island,2023/24,35417,324307,8.5
+Island Health,Central Vancouver Island,2024/25,36533,330444,8.6
+Island Health,North Vancouver Island,2015/16,11350,120897,8.0
+Island Health,North Vancouver Island,2016/17,11972,124467,8.1
+Island Health,North Vancouver Island,2017/18,12584,127670,8.2
+Island Health,North Vancouver Island,2018/19,13076,130455,8.2
+Island Health,North Vancouver Island,2019/20,13497,132617,8.2
+Island Health,North Vancouver Island,2020/21,13838,135633,8.2
+Island Health,North Vancouver Island,2021/22,14304,139379,8.2
+Island Health,North Vancouver Island,2022/23,14728,142386,8.2
+Island Health,North Vancouver Island,2023/24,15105,145294,8.2
+Island Health,North Vancouver Island,2024/25,15420,147977,8.2
+Island Health,South Vancouver Island,2015/16,31359,367120,7.6
+Island Health,South Vancouver Island,2016/17,32341,377850,7.6
+Island Health,South Vancouver Island,2017/18,33406,385528,7.6
+Island Health,South Vancouver Island,2018/19,34649,394513,7.7
+Island Health,South Vancouver Island,2019/20,36221,405352,7.8
+Island Health,South Vancouver Island,2020/21,37150,414074,7.7
+Island Health,South Vancouver Island,2021/22,38371,425185,7.8
+Island Health,South Vancouver Island,2022/23,39988,435903,7.9
+Island Health,South Vancouver Island,2023/24,41268,446091,8.0
+Island Health,South Vancouver Island,2024/25,42735,457006,8.1
+Northern Health,Northeast,2015/16,4568,69490,9.3
+Northern Health,Northeast,2016/17,4621,68157,9.4
+Northern Health,Northeast,2017/18,4815,68230,9.6
+Northern Health,Northeast,2018/19,4935,68630,9.6
+Northern Health,Northeast,2019/20,5111,69422,9.7
+Northern Health,Northeast,2020/21,5330,69925,9.8
+Northern Health,Northeast,2021/22,5666,70974,10.1
+Northern Health,Northeast,2022/23,5953,72804,10.3
+Northern Health,Northeast,2023/24,6300,74565,10.5
+Northern Health,Northeast,2024/25,6533,76727,10.5
+Northern Health,Northern Interior,2015/16,12383,142910,9.6
+Northern Health,Northern Interior,2016/17,12724,143308,9.7
+Northern Health,Northern Interior,2017/18,13100,145081,9.7
+Northern Health,Northern Interior,2018/19,13531,146902,9.8
+Northern Health,Northern Interior,2019/20,14019,148288,9.9
+Northern Health,Northern Interior,2020/21,14444,149161,10.0
+Northern Health,Northern Interior,2021/22,14979,150375,10.2
+Northern Health,Northern Interior,2022/23,15568,152753,10.3
+Northern Health,Northern Interior,2023/24,16193,155258,10.5
+Northern Health,Northern Interior,2024/25,16745,157628,10.6
+Northern Health,Northwest,2015/16,6144,74658,9.3
+Northern Health,Northwest,2016/17,6287,74183,9.4
+Northern Health,Northwest,2017/18,6446,74123,9.5
+Northern Health,Northwest,2018/19,6574,74658,9.5
+Northern Health,Northwest,2019/20,6730,75630,9.5
+Northern Health,Northwest,2020/21,6936,76505,9.6
+Northern Health,Northwest,2021/22,7088,77339,9.6
+Northern Health,Northwest,2022/23,7334,78290,9.8
+Northern Health,Northwest,2023/24,7533,79677,9.8
+Northern Health,Northwest,2024/25,7684,81311,9.8
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2015/16,21543,290407,7.1
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2016/17,22037,291726,7.1
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2017/18,22712,294898,7.2
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2018/19,23332,298863,7.2
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2019/20,24059,304371,7.2
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2020/21,24872,311099,7.3
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2021/22,25797,316994,7.4
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2022/23,27045,324957,7.5
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2023/24,28112,334223,7.6
+Vancouver Coastal Health,North Shore/Coast Garibaldi,2024/25,29135,343592,7.7
+Vancouver Coastal Health,Richmond,2015/16,20711,202284,10.2
+Vancouver Coastal Health,Richmond,2016/17,21321,202332,10.3
+Vancouver Coastal Health,Richmond,2017/18,22095,204546,10.4
+Vancouver Coastal Health,Richmond,2018/19,23205,208353,10.6
+Vancouver Coastal Health,Richmond,2019/20,24209,212972,10.7
+Vancouver Coastal Health,Richmond,2020/21,25213,216433,10.9
+Vancouver Coastal Health,Richmond,2021/22,26646,221275,11.1
+Vancouver Coastal Health,Richmond,2022/23,28228,229329,11.3
+Vancouver Coastal Health,Richmond,2023/24,29537,237316,11.4
+Vancouver Coastal Health,Richmond,2024/25,30974,243458,11.5
+Vancouver Coastal Health,Vancouver,2015/16,54633,648578,9.2
+Vancouver Coastal Health,Vancouver,2016/17,55395,650687,9.2
+Vancouver Coastal Health,Vancouver,2017/18,56533,657449,9.2
+Vancouver Coastal Health,Vancouver,2018/19,58432,671096,9.3
+Vancouver Coastal Health,Vancouver,2019/20,60384,686403,9.4
+Vancouver Coastal Health,Vancouver,2020/21,61671,689193,9.4
+Vancouver Coastal Health,Vancouver,2021/22,63914,699794,9.5
+Vancouver Coastal Health,Vancouver,2022/23,66851,724759,9.7
+Vancouver Coastal Health,Vancouver,2023/24,69386,746401,9.8
+Vancouver Coastal Health,Vancouver,2024/25,71959,761783,9.8
